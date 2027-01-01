@@ -2,6 +2,10 @@
 
 Personal modelling portfolio website and downloadable 3-page PDF comp card for **Akif Omar Moharkan** (Fashion, Editorial & Commercial Model · Actor).
 
+## Live Site
+
+Published with GitHub Pages at [akifomar.github.io/akif-model-portfolio](https://akifomar.github.io/akif-model-portfolio/).
+
 ## Repository Structure
 
 ```text
@@ -43,17 +47,6 @@ python3 -m http.server 8080
 
 Then visit `http://localhost:8080`.
 
-## Deploy to GitHub Pages
+## Deployment
 
-1. Create a new public repository on GitHub named `akif-model-portfolio`.
-2. Push this repository from your project directory:
-
-```bash
-git remote add origin https://github.com/<your-github-username>/akif-model-portfolio.git
-git push -u origin main
-```
-
-3. On GitHub, open **Settings → Pages**.
-4. Under **Source**, choose **Deploy from a branch**, select `main` and `/ (root)`, then click **Save**.
-5. Your live portfolio URL will be:
-   `https://<your-github-username>.github.io/akif-model-portfolio/`
+Deployed via **GitHub Pages** from the `main` branch (`/ (root)`). Push changes to `main` to update the live site.
